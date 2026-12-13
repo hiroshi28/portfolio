@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Kim Joseph D. Bien - BSIT Student Portfolio from Tabaco City. Aspiring web developer passionate about programming and technology.">
+  <title>HiroshiKim - Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="icon" type="image/svg+xml" href="image/favicon.svg">
+
+  <script>
+    if (localStorage.getItem("theme") === "light") {
+      document.documentElement.setAttribute("data-theme", "light");
+    }
+    document.documentElement.classList.add("js");
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner container d-flex align-items-center justify-content-between">
+      <a href="#home" class="logo">HiroshiKim<span>.</span></a>
+
+      <div class="header-right d-flex align-items-center">
+        <nav class="nav" id="nav">
+          <ul class="nav-bar list-unstyled mb-0">
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#knowledge">Skills</a></li>
+            <li><a class="nav-link" href="#education">Education</a></li>
+            <li><a class="nav-link" href="#projects">Projects</a></li>
+            <li><a class="nav-link" href="#work">Work</a></li>
+            <li><a class="nav-link" href="#contact-us">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button class="theme-btn" id="theme-btn" type="button" aria-label="Switch to light mode">
+          <i class="fas fa-sun"></i>
+          <i class="fas fa-moon"></i>
+        </button>
+
+        <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false"
+          aria-controls="nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section class="hero" id="home">
+      <div class="hero-inner container d-flex align-items-center justify-content-between">
+        <div class="hero-content">
+          <p class="hero-tag">// MY PORTFOLIO</p>
+          <h1>Kim Joseph D. Bien</h1>
+          <h2>BSIT Student &amp; Aspiring Web Developer</h2>
+          <p class="hero-text">
+            I build simple, clean websites and tools while studying at the
+            Polytechnic Institute of Tabaco.
+          </p>
+
+          <div class="hero-buttons d-flex flex-wrap gap-2">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="Kim-Joseph-Bien-CV.pdf" class="btn btn-outline" download>Download CV <i class="fas fa-download"></i></a>
+            <a href="#contact-us" class="btn btn-outline">Contact Me</a>
+          </div>
+
+          <div class="social-media d-flex gap-2">
+            <a href="https://www.facebook.com/kimtzy2006" target="_blank" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://github.com/hiroshi28" target="_blank" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:hiroshikim200628@gmail.com" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-photo">
+          <img src="image/me.png" alt="Kim Joseph D. Bien" width="240" height="240">
+          <p class="hero-photo-caption"><span class="status-dot"></span> Open to opportunities</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-inner container">
+        <div class="section-head">
+          <p class="section-label">01 // ABOUT</p>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-layout d-flex align-items-start">
+          <div class="about-text">
+            <p>
+              Hello, my name is <strong>Kim Joseph D. Bien</strong> from
+              <strong>Bacolod, Tabaco City</strong>. You can call me Kim or Joseph, and I am also
+              known as <strong>HiroshiKim</strong> on social media.
+            </p>
+            <p>
+              I have a strong interest in <strong>programming, automation, and technology</strong>.
+              I enjoy creating tools, bots, and websites, and I am currently learning more about
+              <strong>Node.js, HTML, CSS, GitHub, and hosting</strong>.
+            </p>
+          </div>
+
+          <ul class="about-facts list-unstyled mb-0">
+            <li><span>Name</span>Kim Joseph D. Bien</li>
+            <li><span>Location</span>Bacolod, Tabaco City</li>
+            <li><span>School</span>Polytechnic Institute of Tabaco</li>
+            <li><span>Program</span>BSIT - 3RD Year</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- KNOWLEDGE -->
+    <section class="section" id="knowledge">
+      <div class="section-inner container">
+        <div class="section-head">
+          <p class="section-label">02 // SKILLS</p>
+          <h2 class="section-title">Knowledge</h2>
+        </div>
+
+        <div class="knowledge-layout d-flex align-items-center">
+          <ul class="knowledge-list list-unstyled mb-0">
+            <li><b>C++</b> - Basic structure, functions, and simple console programs.</li>
+            <li><b>GitHub</b> - Repositories, uploading files, and organizing project folders.</li>
+            <li><b>Hosting</b> - Deploying HTML, Node.js, and Python projects on Vercel and other platforms.</li>
+          </ul>
+
+          <div class="skills">
+            <div class="skill-box">
+              <div class="skill-info">
+                <span class="skill-name">HTML &amp; CSS</span>
+                <span class="skill-percent">40%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 40%"></div>
+              </div>
+            </div>
+
+            <div class="skill-box">
+              <div class="skill-info">
+                <span class="skill-name">C++ / Java</span>
+                <span class="skill-percent">35%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 35%"></div>
+              </div>
+            </div>
+
+            <div class="skill-box">
+              <div class="skill-info">
+                <span class="skill-name">GitHub</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 80%"></div>
+              </div>
+            </div>
+
+            <div class="skill-box">
+              <div class="skill-info">
+                <span class="skill-name">Node.js</span>
+                <span class="skill-percent">25%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 25%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="section-inner container">
+        <div class="section-head">
+          <p class="section-label">03 // EDUCATION</p>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="card-list d-flex flex-wrap">
+          <div class="info-card current">
+            <span class="card-date">2024 - Present</span>
+            <h3>College (Current 3RD Year)</h3>
+            <p class="place">Polytechnic Institute of Tabaco (PITA)</p>
+            <p>BSIT - Tabaco City</p>
+          </div>
+
+          <div class="info-card">
+            <span class="card-date">Graduated 2024</span>
+            <h3>Senior High School</h3>
+            <p class="place">Tabaco National High School</p>
+            <p>Strand: GAS</p>
+          </div>
+
+          <div class="info-card">
+            <span class="card-date">Graduated 2022</span>
+            <h3>Junior High School</h3>
+            <p class="place">Tabaco National High School</p>
+          </div>
+
+          <div class="info-card">
+            <span class="card-date">Graduated 2018</span>
+            <h3>Elementary</h3>
+            <p class="place">Tabaco North Elementary School</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section-inner container">
+        <div class="section-head">
+          <p class="section-label">04 // PROJECTS</p>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-sub">A few things I have built while learning.</p>
+        </div>
+
+        <div class="project-list d-flex flex-wrap">
+          <article class="project-card">
+            <div class="project-thumb">
+              <img src="image/fsms.png" alt="FSMS Web API project" loading="lazy">
+            </div>
+            <div class="project-info">
+              <h3>FSMS Web API</h3>
+              <p class="project-tags">Web API / Backend</p>
+              <p class="project-desc">
+                A web API for sending SMS messages online. I practiced backend routes,
+                data handling, and working with API endpoints.
+              </p>
+              <ul class="project-meta">
+                <li><span>Role</span>Personal project</li>
+                <li><span>Tech</span>Web API, backend</li>
+              </ul>
+              <a class="project-link" href="https://www.facebook.com/share/p/16FKgTKAf2/" target="_blank">Project Post &#8599;</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb">
+              <img src="image/tiksave.png" alt="Hiroshi TikSave web tool" loading="lazy">
+            </div>
+            <div class="project-info">
+              <h3>Hiroshi TikSave</h3>
+              <p class="project-tags">Node.js / Web Tool</p>
+              <p class="project-desc">
+                A web tool for saving TikTok videos without a watermark. Built with
+                Node.js and deployed on Render.
+              </p>
+              <ul class="project-meta">
+                <li><span>Role</span>Personal project</li>
+                <li><span>Tech</span>Node.js, Render</li>
+              </ul>
+              <a class="project-link" href="https://hiroshi-tiksave.onrender.com" target="_blank">Live Demo &#8599;</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb">
+              <img src="image/project-simcheck.svg" alt="SIM API - PH SIM card checker project" loading="lazy">
+            </div>
+            <div class="project-info">
+              <h3>PH SIM Card Checker</h3>
+              <p class="project-tags">API / Web Tool</p>
+              <p class="project-desc">
+                A simple API/tool that checks a PH SIM card number and returns whether
+                it's active/valid and which brand or network it belongs to. Useful for
+                testing, validation, or projects that need PH SIM checks. For
+                legitimate use only.
+              </p>
+              <ul class="project-meta">
+                <li><span>Role</span>Personal project</li>
+                <li><span>Tech</span>API, Vercel</li>
+              </ul>
+              <a class="project-link" href="https://sim-checker-ph.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo &#8599;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK EXPERIENCE -->
+    <section class="section" id="work">
+      <div class="section-inner container">
+        <div class="section-head">
+          <p class="section-label">05 // EXPERIENCE</p>
+          <h2 class="section-title">Work Experience</h2>
+        </div>
+
+        <div class="card-list d-flex flex-wrap">
+          <div class="info-card current">
+            <span class="card-date">March - April 2024</span>
+            <h3>Joran Advertising</h3>
+            <p class="place">Tabaco City</p>
+            <p>Layouting, printing, and tarp print/layout.</p>
+          </div>
+
+          <div class="info-card">
+            <span class="card-date">2023 - 2024</span>
+            <h3>ChatBot Community LTD</h3>
+            <p class="place">Remote</p>
+            <p>Simple webpage development, Photoshop layouting, and REST API work.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact-us">
+      <div class="section-inner container">
+        <div class="section-head">
+          <p class="section-label">06 // CONTACT</p>
+          <h2 class="section-title">Let's Connect</h2>
+        </div>
+
+        <div class="contact-layout d-flex align-items-start">
+          <div class="contact-intro">
+            <p>
+              Feel free to contact me for projects, school work, or collaboration.
+              I usually reply through email or Facebook.
+            </p>
+
+            <div class="social-media d-flex gap-2">
+              <a href="https://www.facebook.com/kimbien1520" target="_blank" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="https://github.com/hiroshi28" target="_blank" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="mailto:hiroshikim200628@gmail.com" aria-label="Email">
+                <i class="fas fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <a class="contact-item" href="mailto:hiroshikim200628@gmail.com">
+              <span class="contact-icon"><i class="fas fa-envelope"></i></span>
+              <span class="contact-info">
+                <span class="contact-label">Email</span>
+                <span class="contact-link">hiroshikim200628@gmail.com</span>
+              </span>
+            </a>
+
+            <a class="contact-item" href="tel:+639707452447">
+              <span class="contact-icon"><i class="fas fa-phone"></i></span>
+              <span class="contact-info">
+                <span class="contact-label">Phone</span>
+                <span class="contact-link">09707452447</span>
+              </span>
+            </a>
+
+            <a class="contact-item" href="https://www.facebook.com/kimbien1520" target="_blank">
+              <span class="contact-icon"><i class="fab fa-facebook-f"></i></span>
+              <span class="contact-info">
+                <span class="contact-label">Facebook</span>
+                <span class="contact-link">Kim Joseph D. Bien</span>
+              </span>
+            </a>
+
+            <a class="contact-item" href="https://github.com/hiroshi28" target="_blank">
+              <span class="contact-icon"><i class="fab fa-github"></i></span>
+              <span class="contact-info">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-link">@hiroshi28</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; <span id="year">2025</span> <a href="https://facebook.com/kimbien1520" target="_blank">HiroshiKim.</a>
+      Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
